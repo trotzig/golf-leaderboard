@@ -30,7 +30,7 @@ const staticDirs = [
 /** @type {import('@storybook/react-webpack5').StorybookConfig} */
 const config = {
   stories: ['../src/**/*.stories.mdx', '../src/**/*.stories.@(js|jsx|ts|tsx)'],
-  addons: ['@storybook/addon-webpack5-compiler-babel'],
+  addons: ['@storybook/addon-webpack5-compiler-babel', 'happo/storybook/preset'],
   framework: '@storybook/react-webpack5',
   staticDirs,
   webpackFinal: async (config) => {
