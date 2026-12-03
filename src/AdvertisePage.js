@@ -90,8 +90,8 @@ export default function AdvertisePage({
           </li>
         </ul>
         <p>
-          Placements are exclusive, one sponsor at a time, and can be booked for
-          a tournament week, a month or the full season.
+          Placements are exclusive, one sponsor at a time. Book one for a
+          single tournament week, a month or the whole season.
         </p>
       </section>
 
